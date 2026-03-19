@@ -1,0 +1,230 @@
+@font-face {
+  font-family: s-regular;
+  src: url(./SuisseIntl-Regular.woff2);
+}
+
+@font-face {
+  font-family: s-light;
+  src: url(./SuisseIntl-Light.woff2);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+.page1 {
+  height: 100vh;
+  width: 100%;
+  background-color: #dadada;
+  position: relative;
+  color: white;
+}
+
+.page1 video {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.pageContent {
+  height: 100%;
+  width: 100%;
+  position: relative;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 3vw 3vw;
+  font-family: s-light;
+  font-weight: 100;
+}
+
+nav h4 {
+  font-size: 1vw;
+}
+
+nav h3 {
+  font-size: 1vw;
+}
+
+.pageContent h1 {
+  font-family: s-regular;
+  font-size: 26vw;
+  font-weight: 400;
+  line-height: 26vw;
+}
+
+.cursor {
+  height: 6vw;
+  width: 6vw;
+  background-color: #FF5F38;
+  z-index: 11;
+  border-radius: 50%;
+  position: fixed;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transform: translate(-50%, -50%);
+}
+
+.cursor h5 {
+  font-family: s-light;
+  font-size: 1vw;
+  text-align: center;
+}
+
+.page2 {
+  height: 100vh;
+  width: 100%;
+  color: black;
+  padding: 0 2vw;
+}
+
+.headings {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 4.5vw;
+  font-family: s-light;
+}
+
+.page2 hr {
+  margin-top: 1.5vw;
+}
+
+.page2 .content p {
+  font-family: s-regular;
+  font-size: 4.1vw;
+  overflow: hidden;
+}
+
+.page2 .content p span {
+  display: inline-block;
+  line-height: 4.1vw;
+}
+
+.page3 {
+  height: 100vh;
+  width: 100%;
+  position: relative;
+  padding: 3vw;
+}
+
+.page3 .page3-top {
+  text-align: center;
+}
+
+.page3-top h4 {
+  font-family: s-light;
+  font-size: 0.8vw;
+  margin-bottom: 1vw;
+}
+
+.page3-top h4 span {
+  font-family: s-regular;
+  background-color: black;
+  color: #ffffff;
+  padding: 4px 10px;
+  border-radius: 13px;
+}
+
+.page3-top h2 {
+  font-family: s-regular;
+  font-size: 4vw;
+}
+
+.page3 .page3-elements {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  height: 70vh;
+  margin-top: 4.6vw;
+}
+
+.page3 .page3-elements .box {
+  height: 100%;
+  width: 32.7%;
+}
+
+.page3 .page3-elements .box video {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.page3 .page3-elements .box img {
+  position: absolute;
+  height: 75%;
+  object-fit: cover;
+  transition: all 1s ease;
+}
+
+.page3 .page3-elements .box:hover img {
+  opacity: 0;
+}
+
+.bigpic {
+  width: 31%;
+}
+
+.page4 {
+  margin-top: 10vw;
+  height: 100vh;
+  width: 100%;
+  padding: 6vw 0;
+  font-family: s-light;
+}
+
+.page4 .page4-top {
+  font-size: 5vw;
+  border-bottom: 1px solid black;
+  width: 96%;
+  margin-left: 2%;
+}
+
+.swiper {
+  width: 100%;
+  height: 100%;
+}
+
+.swiper-slide {
+  text-align: center;
+  font-size: 18px;
+  background: #444;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+}
+
+.swiper-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.swiper {
+  margin-left: auto;
+  margin-right: auto;
+}
